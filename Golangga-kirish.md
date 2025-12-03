@@ -1,4 +1,4 @@
-# Golanga kirish
+## Golanga kirish
 Go - golang tomonidan yaratilgan, tezkor va soddaligi bilan mashhur.
 
 ## O'rnatish
